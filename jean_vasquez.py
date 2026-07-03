@@ -10,7 +10,7 @@ def iniciafuncion(nombre):
     print("inicia la funcion", nombre)
 iniciafuncion("totalalumnos")
 
-def totalalumnos(codigo):
+def totalalumnos(codigo): 
     iniciafuncion("totalalumnos")
     asignatura = asignaturas[codigo]
     
